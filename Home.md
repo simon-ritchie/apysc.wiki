@@ -1,1 +1,1 @@
-Welcome to the action-py-script wiki!
+Welcome to the apyscript wiki!

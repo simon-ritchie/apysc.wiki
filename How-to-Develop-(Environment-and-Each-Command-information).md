@@ -6,34 +6,34 @@
 
 ```
 $ cd <your project root directory path>
-$ docker image build -t action_py_script:0.1.1 .
+$ docker image build -t apyscript:0.1.1 .
 ```
 
 ### Create Docker Container
 
 ```
-$ docker run -it --name action_py_script -v <your host workspace dir>:/mnt/action-py-script -t action_py_script:0.1.1 bash
+$ docker run -it --name apyscript -v <your host workspace dir>:/mnt/apyscript -t apyscript:0.1.1 bash
 ```
 
 e.g.,
 
 ```
-$ docker run -it --name action_py_script -v /d/workspace/github/action-py-script:/mnt/action-py-script -t action_py_script:0.1.1 bash
+$ docker run -it --name apyscript -v /d/workspace/github/apyscript:/mnt/apyscript -t apyscript:0.1.1 bash
 ```
 
 ### Start Stopping Docker Container
 
 ```
-docker start action_py_script
-docker container exec -it action_py_script bash
+docker start apyscript
+docker container exec -it apyscript bash
 
 ```
 
 ### Remove Docker Container
 
 ```
-docker container stop action_py_script
-docker container rm action_py_script
+docker container stop apyscript
+docker container rm apyscript
 
 ```
 

@@ -37,6 +37,33 @@ docker container rm apyscript
 
 ```
 
+### Build Docker Image for Test Projects
+
+```
+$ cd <your project root directory path>
+$ docker image build -t apyscript_test_projects:0.1.1 ./test_projects/
+```
+
+### Create Docker Container for Test Projects
+
+```
+$ docker run -it --name apyscript_test_projects-v <your host workspace dir>:/mnt/test_projects -t apyscript_test_projects:0.1.1 bash
+```
+
+e.g.,
+
+```
+$ docker run -it --name apyscript_test_projects -v /d/workspace/github/apyscript/test_projects:/mnt/test_projects -t apyscript_test_projects:0.1.1 bash
+```
+
+### Start Stopping Docker Container for Test Projects
+
+```
+docker start apyscript_test_projects
+docker container exec -it apyscript_test_projects bash
+
+```
+
 ## Testing
 
 ### Run Overall Tests

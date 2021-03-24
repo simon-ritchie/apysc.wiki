@@ -6,34 +6,34 @@
 
 ```
 $ cd <your project root directory path>
-$ docker image build -t apyscript:0.1.1 .
+$ docker image build -t apysc:0.1.1 .
 ```
 
 ### Create Docker Container
 
 ```
-$ docker run -it --name apyscript -v <your host workspace dir>:/mnt/apyscript -t apyscript:0.1.1 bash
+$ docker run -it --name apysc -v <your host workspace dir>:/mnt/apysc -t apysc:0.1.1 bash
 ```
 
 e.g.,
 
 ```
-$ docker run -it --name apyscript -v /d/workspace/github/apyscript:/mnt/apyscript -t apyscript:0.1.1 bash
+$ docker run -it --name apysc -v /d/workspace/github/apysc:/mnt/apysc -t apysc:0.1.1 bash
 ```
 
 ### Start Stopping Docker Container
 
 ```
-docker start apyscript
-docker container exec -it apyscript bash
+docker start apysc
+docker container exec -it apysc bash
 
 ```
 
 ### Remove Docker Container
 
 ```
-docker container stop apyscript
-docker container rm apyscript
+docker container stop apysc
+docker container rm apysc
 
 ```
 
@@ -41,26 +41,26 @@ docker container rm apyscript
 
 ```
 $ cd <your project root directory path>
-$ docker image build -t apyscript_test_projects:0.1.1 ./test_projects/
+$ docker image build -t apysc_test_projects:0.1.1 ./test_projects/
 ```
 
 ### Create Docker Container for Test Projects
 
 ```
-$ docker run -it --name apyscript_test_projects-v <your host workspace dir>:/mnt/test_projects -t apyscript_test_projects:0.1.1 bash
+$ docker run -it --name apysc_test_projects-v <your host workspace dir>:/mnt/test_projects -t apysc_test_projects:0.1.1 bash
 ```
 
 e.g.,
 
 ```
-$ docker run -it --name apyscript_test_projects -v /d/workspace/github/apyscript/test_projects:/mnt/test_projects -t apyscript_test_projects:0.1.1 bash
+$ docker run -it --name apysc_test_projects -v /d/workspace/github/apysc/test_projects:/mnt/test_projects -t apysc_test_projects:0.1.1 bash
 ```
 
 ### Start Stopping Docker Container for Test Projects
 
 ```
-docker start apyscript_test_projects
-docker container exec -it apyscript_test_projects bash
+docker start apysc_test_projects
+docker container exec -it apysc_test_projects bash
 
 ```
 
@@ -69,13 +69,13 @@ docker container exec -it apyscript_test_projects bash
 ### Run Overall Tests
 
 ```
-$ pytest --cov=./apyscript tests/ -v -s --workers auto --lf
+$ pytest --cov=./apysc tests/ -v -s --workers auto --lf
 ```
 
 If you want to check coverage missed statement, add `--cov-report term-missing` option:
 
 ```
-$ pytest --cov=./apyscript tests/ -v -s --workers auto --lf --cov-report term-missing
+$ pytest --cov=./apysc tests/ -v -s --workers auto --lf --cov-report term-missing
 ```
 
 ## Apply Lints
@@ -119,7 +119,7 @@ $ numdoclint -p ./ -r -f test,sample,_test,_sample
 ### mypy
 
 ```
-$ mypy --ignore-missing-imports --follow-imports skip --disallow-untyped-calls --disallow-untyped-defs --strict-optional --strict-equality ./apyscript/ ./tests/ ./test_projects/
+$ mypy --ignore-missing-imports --follow-imports skip --disallow-untyped-calls --disallow-untyped-defs --strict-optional --strict-equality ./apysc/ ./tests/ ./test_projects/
 ```
 
 ## PyPI

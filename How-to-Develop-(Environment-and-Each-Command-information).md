@@ -75,7 +75,7 @@ $ pytest --cov=./apysc tests/ -v -s --workers auto --lf
 If you want to check coverage missed statement, add `--cov-report term-missing` option:
 
 ```
-$ pytest --cov=./apysc tests/ -v -s --workers auto --lf --cov-report term-missing
+$ pytest --cov=./apysc tests/ -v -s --workers auto --cov-report term-missing
 ```
 
 ## Apply Lints

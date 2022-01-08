@@ -69,13 +69,25 @@ docker container exec -it apysc_test_projects bash
 ### Run Overall Tests
 
 ```
-$ pytest --cov=./apysc tests/ -v -s --workers auto --lf
+$ pytest -v -s --workers auto
+```
+
+With coverage (these command becomes slow):
+
+```
+$ pytest --cov=./apysc tests/ -v -s --workers auto
 ```
 
 If you want to check coverage missed statement, add `--cov-report term-missing` option:
 
 ```
 $ pytest --cov=./apysc tests/ -v -s --workers auto --cov-report term-missing
+```
+
+### Doctest
+
+```
+$ pytest ./apysc/ --doctest-modules --workers auto -v -s
 ```
 
 ## Apply Lints

@@ -1,5 +1,9 @@
 # How to Develop
 
+## Notes
+
+**This document is outdated and will be moved to GitHub Pages documents.**
+
 ## Docker Manipulations
 
 ### Build Docker Image
